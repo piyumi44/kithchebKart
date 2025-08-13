@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="ic_kitchen_kart_logo" />
+    <drawable name="ic_payment" />
+    <drawable name="ic_local_dining" />
+    <drawable name="ic_home" />
+</resources>
