@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <item name="tv_welcome" type="id" />
-    <item name="tv_app_description" type="id" />
-    <item name="btn_browse_food" type="id" />
-    <item name="btn_login" type="id" />
-    <item name="btn_register" type="id" />
-</resources>

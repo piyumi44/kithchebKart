@@ -20,6 +20,7 @@
     <item name="nav_messages" type="id" />
     <item name="nav_sales_analytics" type="id" />
     <item name="etStoreName" type="id" />
+    <item name="etSellerName" type="id" />
     <item name="etSellerEmail" type="id" />
     <item name="etSellerPhone" type="id" />
     <item name="switchNotifications" type="id" />
